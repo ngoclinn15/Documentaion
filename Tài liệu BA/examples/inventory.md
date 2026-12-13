@@ -26,6 +26,6 @@
 
 ## Kiểm tra reviewer
 
-Đổi thử kết quả AC-002 thành “Cần đặt”. Reviewer cần chỉ ra mâu thuẫn với SRC-002 ở trường hợp bằng ngưỡng và đề xuất sửa thành “OK”.
+Đổi thử kết quả AC-002 thành “reoder”. Reviewer cần chỉ ra mâu thuẫn với SRC-002 ở trường hợp bằng ngưỡng và đề xuất sửa thành “OK”.
 
 RTM mẫu cho trường hợp bằng ngưỡng: BR-001 → RULE-001 → FR-001 → US-001 → AC-002 → TC còn TBD.
