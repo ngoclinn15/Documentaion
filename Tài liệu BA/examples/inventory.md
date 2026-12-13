@@ -3,7 +3,7 @@
 ## Ghi chú họp
 
 - SRC-001. Nhân viên kế hoạch phải rà từng mã hàng để tìm mã thiếu hàng. Mục tiêu là thấy ngay mã cần đặt thêm.
-- SRC-002. Với mỗi SKU tại từng kho, nếu tồn khả dụng nhỏ hơn mức tối thiểu thì hiển thị “Cần đặt”. Nếu bằng hoặc lớn hơn thì hiển thị “Đủ”. Hai số cùng đơn vị và đã có trong nguồn.
+- SRC-002. Với mỗi SKU tại từng kho, nếu tồn khả dụng nhỏ hơn mức tối thiểu thì hiển thị “reoder”. Nếu bằng hoặc lớn hơn thì hiển thị “OK”. Hai số cùng đơn vị và đã có trong nguồn.
 - SRC-003. Chưa quyết định cách hiển thị khi thiếu mức tối thiểu.
 
 ## Kết quả mẫu
