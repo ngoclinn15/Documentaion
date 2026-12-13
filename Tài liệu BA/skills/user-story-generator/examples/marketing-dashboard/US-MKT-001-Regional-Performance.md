@@ -90,5 +90,5 @@ Trong ví dụ, Miền Trung có Win Rate 20%, thấp hơn mức chung 10 điể
 
 **Cần chốt trước UAT** — Marketing và Head Sales xác nhận địa bàn ghi nhận, trường ngày cho từng KPI, mẫu số Win Rate, cách hiển thị khi không có cơ hội và quy tắc phân bổ doanh thu. Nhóm dữ liệu đối chiếu khóa liên kết, logic DAX và tương tác bộ lọc.
 
-[Quay lại bộ tài liệu](../../README.md)
+[Quay lại bộ tài liệu](README.md)
 

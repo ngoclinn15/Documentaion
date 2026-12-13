@@ -40,4 +40,4 @@
 
 **Cần xác nhận** — [Quyết định còn mở, người xác nhận và ảnh hưởng đến nghiệm thu]
 
-[Xem ví dụ Marketing](Examples/Marketing-Dashboard/US-MKT-001-Regional-Performance.md)
+[Xem ví dụ Marketing](../examples/marketing-dashboard/US-MKT-001-Regional-Performance.md)
