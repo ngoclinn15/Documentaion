@@ -1,4 +1,4 @@
-# Senior BA Copilot
+# Tài liệu BA
 
 Bộ 5 hướng dẫn Markdown cho BA. Có thể dùng riêng từng file hoặc theo thứ tự dưới đây.
 
