@@ -1,11 +1,4 @@
----
-name: brd-generator
-description: Dùng khi cần tài liệu yêu cầu kinh doanh, xác định mục tiêu, phạm vi và giá trị dự án.
----
-
-# Viết BRD
-
-Viết bằng tiếng Việt trừ khi được yêu cầu khác. Giữ mã đã có, cấp mã mới theo dạng PREFIX-001. Dẫn nguồn đến mục hoặc dòng tương ứng. Phân biệt nội dung đã xác nhận, đề xuất và TBD. Không tự đặt quy tắc, số liệu hoặc quyền duyệt. Khi thiếu thông tin, xuất bản nháp phần đủ căn cứ và đánh dấu phần bị chặn.
+# Tài liệu BRD
 
 ## Quy trình
 
