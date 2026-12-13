@@ -26,23 +26,62 @@ Mô tả bối cảnh nghiệp vụ, hệ thống nguồn và đích, luồng d�
 
 ## 3. Yêu cầu chức năng · Functional Requirements
 
-Đặc tả hành vi dùng chung trước. Sao chép khối dưới cho từng chức năng. Đánh số bước để chỉ rõ điểm rẽ nhánh, trạng thái sau lỗi và cách tiếp tục.
+Mỗi yêu cầu chức năng (FR) mô tả một hành vi có thể kiểm chứng của hệ thống. Nêu rõ điều kiện kích hoạt, cách xử lý và kết quả mà người dùng hoặc hệ thống liên quan có thể xác minh.
 
-| FR-ID | Tên chức năng | BRD-ID | Actor | Trigger | Tiền điều kiện | RULE-ID |
-|---|---|---|---|---|---|---|
-| [FR-ID] | [Tên chức năng] | [BRD-ID] | [Actor] | [Trigger] | [Tiền điều kiện] | [RULE-ID] |
+### 3.1. Danh mục chức năng · Functional Catalogue
 
-| Bước | Hành động của tác nhân | Xử lý hệ thống | Phản hồi quan sát được | Dữ liệu thay đổi |
+Ghi một dòng cho mỗi chức năng. Với hành vi dùng chung, cấp một mã FR và liệt kê các phân hệ áp dụng. Tại từng phân hệ, tham chiếu mã đó và ghi rõ điểm khác biệt nếu có.
+
+| FR-ID | Tên chức năng | Phạm vi áp dụng | Mục tiêu nghiệp vụ | Nguồn yêu cầu |
 |---|---|---|---|---|
-| [Bước] | [Hành động của tác nhân] | [Xử lý hệ thống] | [Phản hồi quan sát được] | [Dữ liệu thay đổi] |
+| [FR-001] | [Động từ + đối tượng] | [Một hoặc nhiều phân hệ] | [Kết quả cần đạt] | [BRD-ID / BR-ID / US-ID / SRC-ID] |
 
-| Bước gốc | Điều kiện rẽ nhánh | Luồng thay thế hoặc ngoại lệ | Thông báo | Phục hồi | Hậu điều kiện |
-|---|---|---|---|---|---|
-| [Bước gốc] | [Điều kiện rẽ nhánh] | [Luồng thay thế hoặc ngoại lệ] | [Thông báo] | [Phục hồi] | [Hậu điều kiện] |
+### 3.2. Đặc tả từng chức năng · Functional Specification
 
-| Trang hoặc màn hình | Thành phần | Chỉ số hoặc trường | Mặc định | Bộ lọc và tương tác | FR-ID |
-|---|---|---|---|---|---|
-| [Trang hoặc màn hình] | [Thành phần] | [Chỉ số hoặc trường] | [Mặc định] | [Bộ lọc và tương tác] | [FR-ID] |
+Lặp lại khối dưới đây cho mỗi FR. Với hành vi đơn giản, có thể gộp luồng chính thành một bước.
+
+#### [FR-001] · [Tên chức năng]
+
+**Phát biểu yêu cầu** — Khi [sự kiện] xảy ra và [điều kiện] được đáp ứng, hệ thống phải [hành vi] để [kết quả có thể kiểm chứng].
+
+| Thuộc tính | Nội dung đặc tả |
+|---|---|
+| Tác nhân hoặc nguồn kích hoạt | [Vai trò người dùng, hệ thống liên quan hoặc bộ lập lịch] |
+| Sự kiện kích hoạt | [Thao tác, yêu cầu tích hợp, sự kiện dữ liệu hoặc thời điểm] |
+| Tiền điều kiện | [Trạng thái, quyền và dữ liệu cần có trước khi bắt đầu] |
+| Đầu vào | [Dữ liệu, tham số, nguồn và điều kiện hợp lệ. Tham chiếu mục 4] |
+| Quy tắc áp dụng | [RULE-ID ở mục 5, phạm vi quyền ở mục 6 và FR dùng chung] |
+| Đầu ra | [Kết quả trả về, bản ghi, tệp, sự kiện hoặc thông báo và bên nhận] |
+| Hậu điều kiện | [Trạng thái cuối, dữ liệu thay đổi hoặc cần giữ nguyên] |
+| Tiêu chí nghiệm thu | [AC-ID ở mục 9 và bằng chứng dùng để kiểm tra] |
+
+**Luồng xử lý chính · Main Flow**
+
+| Bước | Hành động hoặc sự kiện | Hệ thống xử lý | Kết quả có thể kiểm chứng |
+|---|---|---|---|
+| 1 | [Tiếp nhận đầu vào] | [Kiểm tra điều kiện] | [Kết quả kiểm tra] |
+| 2 | [Điều kiện được đáp ứng] | [Thực hiện nghiệp vụ theo RULE-ID] | [Đầu ra và trạng thái cuối] |
+
+**Luồng thay thế và ngoại lệ · Alternative & Exception Flows**
+
+| Mã và bước gốc | Điều kiện phát sinh | Cách xử lý | Trạng thái sau xử lý | Bước tiếp theo |
+|---|---|---|---|---|
+| A1 · Bước [n] | [Trường hợp hợp lệ khác] | [Xử lý thay thế] | [Kết quả tương ứng] | [Quay lại bước nào hoặc kết thúc] |
+| E1 · Bước [n] | [Dữ liệu không hợp lệ hoặc lỗi xử lý] | [Phản hồi cho bên gọi hoặc ghi nhận lỗi] | [Dữ liệu đã lưu, giữ nguyên hoặc hoàn tác] | [Điều kiện thử lại hoặc kết thúc] |
+
+### 3.3. Nội dung bổ sung theo loại chức năng · Functional Variants
+
+Chỉ chọn các dòng phù hợp. Gắn nội dung bổ sung với FR-ID tương ứng và tham chiếu phần đặc tả chi tiết để tránh lặp quy tắc.
+
+| Loại chức năng | Nội dung cần làm rõ |
+|---|---|
+| Quản lý dữ liệu | Trường bắt buộc, kiểm tra trùng, quyền tạo, sửa, xóa và lịch sử thay đổi |
+| Phê duyệt | Cấp duyệt, điều kiện chuyển trạng thái, từ chối, trả lại và gửi lại |
+| Tra cứu, báo cáo, dashboard | Điều kiện tìm kiếm, bộ lọc mặc định, phạm vi áp dụng, tương tác và kết quả khi không có dữ liệu |
+| Nhập hoặc xuất tệp | Định dạng, ánh xạ trường, xử lý dòng lỗi, kết quả từng phần và đối soát |
+| API và đồng bộ dữ liệu | Hệ thống gửi và nhận, mã tham chiếu, phản hồi, xử lý yêu cầu lặp và đối soát khi hết thời gian chờ |
+| Xử lý theo lịch | Lịch chạy, múi giờ, phạm vi dữ liệu, điều kiện chạy lại và cách xác nhận hoàn tất |
+| Thông báo | Sự kiện, người nhận, kênh gửi, nội dung, điều kiện tránh gửi trùng và xử lý gửi lỗi |
 
 ## 4. Yêu cầu dữ liệu · Data Requirements
 
