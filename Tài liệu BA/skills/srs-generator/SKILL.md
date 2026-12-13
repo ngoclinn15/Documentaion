@@ -1,8 +1,3 @@
----
-name: srs-generator
-description: Chuyển BRD, biên bản, nguyên mẫu và yêu cầu nghiệp vụ thành SRS cho Dev, QA và UAT. Hỗ trợ đặc tả phần mềm, Data Warehouse và dashboard BI.
----
-
 # Tài liệu SRS
 
 [Khung SRS 11 chương](assets/SRS-template.md) · [Ví dụ Dashboard Marketing](examples/SRS-Marketing.md) · [57 tiêu chí UAT theo trang](examples/UAT-Marketing.md)
