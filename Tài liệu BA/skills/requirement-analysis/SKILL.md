@@ -1,11 +1,7 @@
----
-name: requirement-analysis
-description: Dùng khi nhận ghi chú họp, yêu cầu thay đổi hoặc cần tìm điểm mơ hồ trước khi viết BRD hay SRS.
----
 
 # Phân tích yêu cầu
 
-Viết bằng tiếng Việt trừ khi được yêu cầu khác. Giữ mã đã có, cấp mã mới theo dạng PREFIX-001. Dẫn nguồn đến mục hoặc dòng tương ứng. Phân biệt nội dung đã xác nhận, đề xuất và TBD. Không tự đặt quy tắc, số liệu hoặc quyền duyệt. Khi thiếu thông tin, xuất bản nháp phần đủ căn cứ và đánh dấu phần bị chặn.
+Phân biệt nội dung đã xác nhận, đề xuất và TBD. Không tự đặt quy tắc, số liệu hoặc quyền duyệt. Khi thiếu thông tin, xuất bản nháp phần đủ căn cứ và đánh dấu phần bị chặn.
 
 ## Quy trình
 
