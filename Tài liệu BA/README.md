@@ -16,8 +16,4 @@ Bộ 5 hướng dẫn Markdown cho BA. Có thể dùng riêng từng file hoặc
 
 > Đọc lần lượt 5 hướng dẫn trong thư mục skills. Phân tích ghi chú họp, viết BRD và SRS rút gọn, tạo User Story kèm AC, rồi review và lập RTM. Giữ nguyên mã nguồn SRC. Tách câu hỏi chưa chốt khỏi yêu cầu đã xác nhận.
 
-## Dùng với n8n
-
-Đọc nội dung văn bản của file theo loại yêu cầu, truyền vào trường skill_content và đặt ghi chú trong trường requirement riêng. Ví dụ với SRS, đọc Tài liệu BA/skills/srs-generator/SKILL.md. Chuyển bản nháp và nguồn sang bước review trước khi BA duyệt.
-
 Kho này lưu hướng dẫn. Việc tự động gọi skill cần cấu hình riêng trong công cụ sử dụng. Chỉ đưa ví dụ giả lập vào kho công khai.
