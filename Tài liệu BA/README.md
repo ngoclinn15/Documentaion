@@ -18,6 +18,6 @@ Bộ 5 hướng dẫn Markdown cho BA. Có thể dùng riêng từng file hoặc
 
 ## Dùng với n8n
 
-Đọc nội dung văn bản của file theo loại yêu cầu, truyền vào trường skill_content và đặt ghi chú trong trường requirement riêng. Ví dụ với SRS, đọc senior-ba-copilot/skills/srs-generator/SKILL.md. Chuyển bản nháp và nguồn sang bước review trước khi BA duyệt.
+Đọc nội dung văn bản của file theo loại yêu cầu, truyền vào trường skill_content và đặt ghi chú trong trường requirement riêng. Ví dụ với SRS, đọc Tài liệu BA/skills/srs-generator/SKILL.md. Chuyển bản nháp và nguồn sang bước review trước khi BA duyệt.
 
 Kho này lưu hướng dẫn. Việc tự động gọi skill cần cấu hình riêng trong công cụ sử dụng. Chỉ đưa ví dụ giả lập vào kho công khai.
