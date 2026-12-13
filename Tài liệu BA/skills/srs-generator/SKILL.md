@@ -32,6 +32,5 @@ description: Chuyển BRD, biên bản, nguyên mẫu và yêu cầu nghiệp v�
 
 ## Quy ước bàn giao
 
-Viết tiếng Việt trừ khi có yêu cầu khác. Dùng [mẫu điền](assets/SRS-template.md) để soạn mới. Khi cập nhật, giữ lịch sử và chỉ rõ ảnh hưởng. Với thông tin chưa có căn cứ, ghi TBD, người cần xác nhận và ảnh hưởng đến triển khai hoặc nghiệm thu. Bàn giao phần đủ căn cứ ở trạng thái Draft.
+Dùng [mẫu điền](assets/SRS-template.md) để soạn mới. Khi cập nhật, giữ lịch sử và chỉ rõ ảnh hưởng. Với thông tin chưa có căn cứ, ghi TBD, người cần xác nhận và ảnh hưởng đến triển khai hoặc nghiệm thu. Bàn giao phần đủ căn cứ ở trạng thái Draft.
 
-Trong ví dụ Marketing, BR là Business Rule, tương ứng RULE trong mẫu. Không áp dụng ngưỡng SLA, phạm vi phễu hoặc quy tắc tính KPI của ví dụ cho dự án khác khi chưa có xác nhận.
