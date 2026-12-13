@@ -32,5 +32,5 @@ description: Chuyển BRD, biên bản, nguyên mẫu và yêu cầu nghiệp v�
 
 ## Quy ước bàn giao
 
-Dùng [mẫu điền](assets/SRS-template.md) để soạn mới. Khi cập nhật, giữ lịch sử và chỉ rõ ảnh hưởng. Với thông tin chưa có căn cứ, ghi TBD, người cần xác nhận và ảnh hưởng đến triển khai hoặc nghiệm thu. Bàn giao phần đủ căn cứ ở trạng thái Draft.
+Dùng [mẫu điền](assets/SRS-template.md) để soạn mới. Khi cập nhật, giữ lịch sử và chỉ rõ ảnh hưởng. Với thông tin chưa có căn cứ ghi TBD (To Be Determined), người cần xác nhận và ảnh hưởng đến triển khai hoặc nghiệm thu. Bàn giao phần đủ căn cứ ở trạng thái Draft.
 
